@@ -1,0 +1,5 @@
+docs/
+artifacts/
+dist/
+action/dist/
+pnpm-lock.yaml

@@ -1,0 +1,73 @@
+{
+  "name": "attesthook",
+  "version": "0.1.0",
+  "description": "Deterministic proof that an agent's test or build claim matches an execution receipt and the exact Git tree.",
+  "type": "module",
+  "bin": {
+    "attesthook": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "schemas",
+    "action/dist",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "packageManager": "pnpm@10.14.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/attesthook/attesthook.git"
+  },
+  "homepage": "https://github.com/attesthook/attesthook#readme",
+  "bugs": {
+    "url": "https://github.com/attesthook/attesthook/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "keywords": [
+    "ai-agent",
+    "git",
+    "testing",
+    "verification",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && esbuild action/main.ts --bundle --platform=node --target=node22 --format=esm --outfile=action/dist/index.js --banner:js=\"import { createRequire as __attesthookCreateRequire } from 'node:module'; const require = __attesthookCreateRequire(import.meta.url);\"",
+    "build:action": "esbuild action/main.ts --bundle --platform=node --target=node22 --format=esm --outfile=action/dist/index.js --banner:js=\"import { createRequire as __attesthookCreateRequire } from 'node:module'; const require = __attesthookCreateRequire(import.meta.url);\"",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:action": "tsx scripts/action-smoke.ts",
+    "smoke:cli": "tsx scripts/cli-smoke.ts",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "demo": "tsx src/cli.ts demo --format text",
+    "prepack": "pnpm build"
+  },
+  "dependencies": {
+    "ajv": "8.18.0",
+    "commander": "14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.0",
+    "esbuild": "0.25.12",
+    "prettier": "3.9.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}

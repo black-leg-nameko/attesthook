@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://attesthook.dev/schemas/adapter-event-v1.json",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schemaVersion",
+    "event",
+    "cwd",
+    "sessionId",
+    "stopHookActive",
+    "lastAssistantMessage"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "attesthook.adapter-event/v1" },
+    "event": { "const": "agent.stop" },
+    "cwd": { "type": "string", "minLength": 1 },
+    "sessionId": { "type": "string", "maxLength": 4096 },
+    "stopHookActive": { "type": "boolean" },
+    "lastAssistantMessage": { "type": "string", "maxLength": 131072 }
+  }
+}

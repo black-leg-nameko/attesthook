@@ -1,0 +1,7 @@
+node_modules/
+dist/
+!action/dist/
+!action/dist/index.js
+coverage/
+*.tgz
+.DS_Store

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://attesthook.dev/schemas/receipt-v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "receiptId",
+    "claimType",
+    "result",
+    "command",
+    "execution",
+    "git",
+    "artifacts",
+    "output",
+    "policy",
+    "integrity"
+  ],
+  "properties": {
+    "$schema": { "const": "https://attesthook.dev/schemas/receipt-v1.json" },
+    "schemaVersion": { "const": "attesthook.receipt/v1" },
+    "receiptId": { "type": "string", "pattern": "^[0-9A-HJKMNP-TV-Z]{26}$" },
+    "claimType": { "enum": ["tests", "build"] },
+    "result": { "enum": ["passed", "failed"] },
+    "command": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["argv", "cwd", "timeoutMs"],
+      "properties": {
+        "argv": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "cwd": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).*$"
+        },
+        "timeoutMs": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "startedAt",
+        "finishedAt",
+        "durationMs",
+        "exitCode",
+        "signal",
+        "timedOut",
+        "executor"
+      ],
+      "properties": {
+        "startedAt": { "type": "string", "format": "date-time" },
+        "finishedAt": { "type": "string", "format": "date-time" },
+        "durationMs": { "type": "integer", "minimum": 0 },
+        "exitCode": { "type": ["integer", "null"] },
+        "signal": { "type": ["string", "null"] },
+        "timedOut": { "type": "boolean" },
+        "executor": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "adapter"],
+          "properties": {
+            "kind": { "enum": ["local", "github-actions"] },
+            "adapter": { "enum": ["claude-code", "codex", "stdin", "unknown"] }
+          }
+        }
+      }
+    },
+    "git": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "objectFormat",
+        "headCommit",
+        "startTree",
+        "endTree",
+        "changedDuringRun"
+      ],
+      "properties": {
+        "objectFormat": { "enum": ["sha1", "sha256"] },
+        "headCommit": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{40}(?:[0-9a-f]{24})?$"
+        },
+        "startTree": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}(?:[0-9a-f]{24})?$"
+        },
+        "endTree": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}(?:[0-9a-f]{24})?$"
+        },
+        "changedDuringRun": { "type": "boolean" }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "maxItems": 32,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "kind", "sha256", "sizeBytes"],
+        "properties": {
+          "path": { "type": "string" },
+          "kind": { "enum": ["file", "directory"] },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "sizeBytes": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "digestAlgorithm",
+        "redactedDigest",
+        "preview",
+        "rawBytes",
+        "storedBytes",
+        "truncated",
+        "redactionCount"
+      ],
+      "properties": {
+        "digestAlgorithm": { "const": "sha256" },
+        "redactedDigest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "preview": { "type": "string" },
+        "rawBytes": { "type": "integer", "minimum": 0 },
+        "storedBytes": { "type": "integer", "minimum": 0, "maximum": 4096 },
+        "truncated": { "type": "boolean" },
+        "redactionCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["maxAgeSeconds", "configDigest"],
+      "properties": {
+        "maxAgeSeconds": { "type": "integer", "minimum": 1 },
+        "configDigest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonicalization", "receiptDigest"],
+      "properties": {
+        "canonicalization": { "const": "RFC8785" },
+        "receiptDigest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

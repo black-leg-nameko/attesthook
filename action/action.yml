@@ -1,0 +1,10 @@
+name: attesthook
+description: Internal source mirror of the repository-root action metadata.
+inputs:
+  claims:
+    description: Comma-separated required claims
+    required: false
+    default: tests,build
+runs:
+  using: node24
+  main: dist/index.js

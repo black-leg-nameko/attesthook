@@ -1,0 +1,13 @@
+name: attesthook
+description: Independently rerun checked-in test/build commands and bind the result to the checkout Git tree.
+inputs:
+  claims:
+    description: Comma-separated required claims (tests,build)
+    required: false
+    default: tests,build
+outputs:
+  verified:
+    description: Whether every required claim was independently verified
+runs:
+  using: node24
+  main: action/dist/index.js
