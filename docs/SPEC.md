@@ -2,7 +2,7 @@
 
 - 日付: 2026-08-11
 - 状態: Gate A approved / implementation-ready
-- 入力: [`THESIS.md`](./THESIS.md)、[`ai-dev-workflows.md`](../../research/daily-engineering-tools/ai-dev-workflows.md)
+- 入力: [`THESIS.md`](./THESIS.md) とpre-product research。調査レポート本体はstudio workspaceに保持し、公開repositoryには含めない。
 - ビルド予算: solo developer、1〜3週間
 - 成果物言語: CLI・schema・READMEは英語、内部仕様は日本語
 
@@ -296,10 +296,10 @@ stdoutは `{schemaVersion,event,action:"allow|block",reasonCode,message}` の1 J
 
 ## 10. GitHub Action再検証
 
-同repoのJavaScript Action `attesthook/attesthook@v1` を提供する。
+同repoのJavaScript Action `black-leg-nameko/attesthook@v1` を提供する。
 
 ```yaml
-- uses: attesthook/attesthook@v1
+- uses: black-leg-nameko/attesthook@v1
   with:
     claims: tests,build
 ```

@@ -7,7 +7,7 @@ Thanks for helping make agent evidence safer and easier to inspect. Small, focus
 You need Node.js 22+, Corepack, pnpm 10.14.0, and Git 2.39+ on macOS or Linux.
 
 ```sh
-git clone https://github.com/attesthook/attesthook.git
+git clone https://github.com/black-leg-nameko/attesthook.git
 cd attesthook
 corepack pnpm install --frozen-lockfile
 corepack pnpm build

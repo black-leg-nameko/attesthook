@@ -4,7 +4,7 @@
 - Recommended launch: **Wednesday, 2026-09-02 at 00:01 PT / 07:01 UTC / 16:01 JST**
 - Launch window: 2026-09-02 00:01 PT through 2026-09-04 00:01 PT
 - Primary category: **TypeScript**; all-language GitHub Trending is the stretch target
-- Status: **prepared at Gate C; no repository, package, release, or post has been published**
+- Status: **public repository created; package, release, and posts remain pending**
 - Owner: `[MAINTAINER_NAME]`; response backup: `[BACKUP_NAME]`
 
 This is an execution document, not a claim that demand has been validated. The 100-fixture corpus is synthetic implementation evidence. External 20-user validation, real Claude Code/Codex session-hook delivery testing, and macOS validation have not happened. Do not remove those limitations from launch copy.
@@ -27,9 +27,9 @@ Copy these into a private launch-day worksheet. Stop if any required value is un
 
 | Variable | Required value |
 | --- | --- |
-| `[GITHUB_OWNER]` | Final GitHub owner or organization |
-| `[REPO_URL]` | Public canonical repository URL |
-| `[NPM_URL]` | Published `attesthook@0.1.0` package URL |
+| `[GITHUB_OWNER]` | `black-leg-nameko` |
+| `[REPO_URL]` | `https://github.com/black-leg-nameko/attesthook` |
+| `[NPM_URL]` | `https://www.npmjs.com/package/attesthook` after publication |
 | `[PH_URL]` | Scheduled/live Product Hunt URL |
 | `[HN_ITEM_URL]` | Show HN item after the human submits it |
 | `[MAINTAINER_NAME]` | Human maker who built the project and will answer comments |
@@ -39,7 +39,7 @@ Copy these into a private launch-day worksheet. Stop if any required value is un
 | `[BACKUP_NAME]` | Person authorized to watch issues while the maintainer sleeps, or `NONE` |
 | `[SECURITY_CONTACT]` | Private vulnerability-reporting route verified in GitHub |
 
-Canonical URLs must all use the same owner/name. Replace the placeholder badge URLs and `uses: attesthook/attesthook@v1` examples if the final owner differs.
+Canonical URLs use `black-leg-nameko/attesthook`; recheck badges and Action examples after the release tag exists.
 
 ## Positioning and message guardrails
 
@@ -101,7 +101,7 @@ Do not put the same promotional text into multiple communities at once. Each pos
 - Alternative A (47): `Execution receipts for coding-agent test claims`
 - Alternative B (46): `Bind coding-agent claims to the exact Git tree`
 - **Description (244 characters):** `attesthook is a local-only CLI that lets coding agents claim tests or builds passed only when a fresh execution receipt matches the exact Git working tree. No LLM, account, telemetry, or remote API. Its GitHub Action reruns checked-in commands.`
-- **Primary link:** `[REPO_URL]`
+- **Primary link:** `https://github.com/black-leg-nameko/attesthook`
 - **Pricing:** Free, open source
 - **Thumbnail:** derive a legible 240×240 mark from the terminal motif; keep it under 3 MB
 - **Gallery:** at least two 1270×760 truthful frames plus the demo GIF if accepted
@@ -145,7 +145,7 @@ There is no legitimate way to guarantee Product of the Day. The best evidence-ba
 | B | `Show HN: A local receipt gate for coding-agent test and build claims` | Accurate, but “receipt gate” is abstract before the demo |
 | C | `Show HN: Stop “tests pass” claims without execution evidence` | Pain is immediate, but the imperative reads more promotional and omits the Git-tree differentiator |
 
-Link directly to `[REPO_URL]`, where readers can run the product without signup. Confirm the repository and npm package are public and working before submission.
+Link directly to `https://github.com/black-leg-nameko/attesthook`, where readers can run the product without signup. Confirm the repository and npm package are public and working before submission.
 
 ### Submission and first-comment fact sheet — human rewrite required
 
@@ -181,7 +181,7 @@ If verified, choose **one** relevant subreddit and rewrite this conditional outl
 
 **Working title:** `I built a local CLI that checks a coding agent’s “tests pass” claim against the exact Git tree`
 
-**Body outline:** disclose “I built this”; show the safe demo command and exact failure; explain deterministic receipt/tree binding; state synthetic/Linux-only/real-hook/macOS gaps; ask for technical workflow feedback; link once to `[REPO_URL]`. Do not mention Product Hunt rank, ask for votes/stars, repeat the post across subreddits, or use unsolicited DMs. If rules cannot be verified by 2026-09-01 12:00 PT, set Reddit to `SKIP`; this does not block the overall launch.
+**Body outline:** disclose “I built this”; show the safe demo command and exact failure; explain deterministic receipt/tree binding; state synthetic/Linux-only/real-hook/macOS gaps; ask for technical workflow feedback; link once to `https://github.com/black-leg-nameko/attesthook`. Do not mention Product Hunt rank, ask for votes/stars, repeat the post across subreddits, or use unsolicited DMs. If rules cannot be verified by 2026-09-01 12:00 PT, set Reddit to `SKIP`; this does not block the overall launch.
 
 ## X drafts
 
@@ -195,7 +195,7 @@ Post manually from an authentic maintainer account. No reply bot, mass tagging, 
 >
 > Try the safe demo: `npx --yes attesthook@0.1.0 demo`
 >
-> [REPO_URL]
+> https://github.com/black-leg-nameko/attesthook
 
 Attach `assets/demo.gif`. Before posting, the human must confirm every statement still matches the released candidate.
 
@@ -214,7 +214,7 @@ Attach `assets/demo.gif`. Before posting, the human must confirm every statement
 >
 > 安全なデモ: `npx --yes attesthook@0.1.0 demo`
 >
-> [REPO_URL]
+> https://github.com/black-leg-nameko/attesthook
 
 Do not publish both language versions within seconds as duplicated amplification. Use the language that matches the account’s real audience; publish the other only if it serves a distinct audience.
 
@@ -228,7 +228,7 @@ Do not publish both language versions within seconds as duplicated amplification
 >
 > This is an early v0.1. The current corpus is synthetic, testing was Linux-only, and real Claude Code/Codex hook delivery plus the 20-user demand test are still open. I would value concrete feedback on whether structured completion claims fit your agent workflow.
 >
-> [REPO_URL]
+> https://github.com/black-leg-nameko/attesthook
 
 Post from the maker’s real profile. Do not ask for likes, shares, or predetermined colleague engagement. LinkedIn’s policies require authentic, relevant participation and prohibit artificial engagement and repetitive unsolicited promotion.
 
@@ -295,7 +295,7 @@ Do not infer channel attribution where none exists. The primary product signal i
 ### T−14 to T−3 days
 
 - [ ] Run and save the Trending calibration above; sign off the resulting targets.
-- [ ] Resolve `[GITHUB_OWNER]`, canonical URLs, maintainer/backup coverage, and private security route.
+- [ ] Confirm canonical URLs, maintainer/backup coverage, and private security route.
 - [ ] Complete real macOS smoke or keep the limitation prominent; a failure is a launch blocker if README still promises working macOS support.
 - [ ] Test at least one real Claude Code session and one real Codex session if available; otherwise keep “delivery unvalidated” everywhere.
 - [ ] Create the public repository only after explicit user authorization; apply `launch/github-settings.md`.

@@ -2,8 +2,8 @@
 
 **Stop coding agents from claiming “tests pass” without a matching exit code and exact Git tree.**
 
-[![CI](https://github.com/attesthook/attesthook/actions/workflows/ci.yml/badge.svg)](https://github.com/attesthook/attesthook/actions/workflows/ci.yml)
-[![Security](https://github.com/attesthook/attesthook/actions/workflows/security.yml/badge.svg)](https://github.com/attesthook/attesthook/actions/workflows/security.yml)
+[![CI](https://github.com/black-leg-nameko/attesthook/actions/workflows/ci.yml/badge.svg)](https://github.com/black-leg-nameko/attesthook/actions/workflows/ci.yml)
+[![Security](https://github.com/black-leg-nameko/attesthook/actions/workflows/security.yml/badge.svg)](https://github.com/black-leg-nameko/attesthook/actions/workflows/security.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-0b7285.svg)](LICENSE)
 
 ![attesthook blocks a false passing-test claim using its failed execution receipt](assets/demo.gif)
@@ -67,7 +67,7 @@ steps:
   - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
     with:
       persist-credentials: false
-  - uses: attesthook/attesthook@v1
+  - uses: black-leg-nameko/attesthook@v1
     with:
       claims: tests,build
 ```
@@ -101,7 +101,7 @@ The 100-fixture corpus is synthetic, minimal, and redacted. It validates determi
 - Add macOS CI and user-provided edge-case fixtures.
 - Evaluate signed receipts only after the local claim-to-tree wedge is validated.
 
-Scope and prioritization live in [GitHub issues](https://github.com/attesthook/attesthook/issues). Launch-ready newcomer tasks are drafted in [`launch/good-first-issues.md`](launch/good-first-issues.md).
+Scope and prioritization live in [GitHub issues](https://github.com/black-leg-nameko/attesthook/issues). Launch-ready newcomer tasks are drafted in [`launch/good-first-issues.md`](launch/good-first-issues.md).
 
 ## Development
 

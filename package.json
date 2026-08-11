@@ -27,11 +27,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/attesthook/attesthook.git"
+    "url": "git+https://github.com/black-leg-nameko/attesthook.git"
   },
-  "homepage": "https://github.com/attesthook/attesthook#readme",
+  "homepage": "https://github.com/black-leg-nameko/attesthook#readme",
   "bugs": {
-    "url": "https://github.com/attesthook/attesthook/issues"
+    "url": "https://github.com/black-leg-nameko/attesthook/issues"
   },
   "publishConfig": {
     "access": "public",

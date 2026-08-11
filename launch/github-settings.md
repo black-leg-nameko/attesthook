@@ -4,7 +4,7 @@ These are manual owner actions. They were not applied because this repository ha
 
 ## Metadata
 
-- **Repository:** `attesthook/attesthook` (confirm final owner before release)
+- **Repository:** `black-leg-nameko/attesthook`
 - **Description (112 characters):** `Local CLI that binds coding-agent test/build claims to execution receipts and the exact Git working tree.`
 - **Website:** leave blank until a real documentation or product URL exists
 - **Topics (10):** `ai-agents`, `cli`, `developer-tools`, `testing`, `verification`, `git`, `github-actions`, `claude-code`, `codex`, `typescript`

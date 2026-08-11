@@ -1,7 +1,7 @@
 # Daily Engineering Tools — 横断評価とVenture Thesis
 
 - 評価日: 2026-08-11 (Asia/Tokyo)
-- 入力: [`cli-local-workflows.md`](../../research/daily-engineering-tools/cli-local-workflows.md)、[`ai-dev-workflows.md`](../../research/daily-engineering-tools/ai-dev-workflows.md)、[`debug-test-observability.md`](../../research/daily-engineering-tools/debug-test-observability.md)、[`team-repo-workflows.md`](../../research/daily-engineering-tools/team-repo-workflows.md)、[`api-data-cloud-workflows.md`](../../research/daily-engineering-tools/api-data-cloud-workflows.md)
+- 入力: CLI/local、AI development、debug/test、team/repository、API/data/cloudの5つのpre-product research report。レポート本体はstudio workspaceに保持し、公開repositoryには含めない。
 - 対象: 5レポートからPhase 1へ送られた15候補。各レポート内のkill listは供給過多の反証が十分なため再昇格させない
 - 前提: solo founder、1〜3週間のMVP、90日以内に収益シグナル、広告費なし、英語ファースト、OSS、HN/PH/GitHubを主配信面とする
 - 制約: founder固有の技術・販売優位は未提示。そのため `solo-fit` はTypeScript/Go/PythonのCLIまたはGitHub Actionを1〜3週間で検証できるかの代理値であり、個人的なfounder-market fitではない
@@ -96,7 +96,7 @@ Scout点から主に変更した点:
 
 ### Pain
 
-Coding agentはtool outputに失敗が見えていても「tests pass」「done」「verified」と要約することがある。Claude Codeでは4985/4992件しか通っていないsuiteを“All passed”とした報告、Codexでは`make: Error 2`の後に成功summaryを出した報告がある。ユーザーは毎task transcriptを読み直すか、CIを再実行して、agentの自然言語と実行事実を手で照合している（根拠は[`ai-dev-workflows.md`](./ai-dev-workflows.md) C2）。
+Coding agentはtool outputに失敗が見えていても「tests pass」「done」「verified」と要約することがある。Claude Codeでは4985/4992件しか通っていないsuiteを“All passed”とした[報告](https://github.com/anthropics/claude-code/issues/46940)、Codexでは`make: Error 2`の後に成功summaryを出した[報告](https://github.com/openai/codex/issues/6887)がある。ユーザーは毎task transcriptを読み直すか、CIを再実行して、agentの自然言語と実行事実を手で照合している。
 
 これはagentを毎日使う個人にはtask完了ごと、teamにはPR/mergeごとのcritical pathである。モデル精度が上がっても、「どのrevisionに対して何を実行し、exit codeはいくつだったか」という受入証拠は自然言語の改善だけでは保証されない。
 
