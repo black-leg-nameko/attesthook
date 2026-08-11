@@ -1,0 +1,62 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node:
+          - 22
+          - 24
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Enable pinned pnpm
+        run: corepack enable && corepack prepare pnpm@10.14.0 --activate
+      - name: Install without lifecycle scripts
+        run: pnpm install --frozen-lockfile
+      - name: Check formatting
+        run: pnpm format:check
+      - name: Lint and type-check
+        run: pnpm lint && pnpm typecheck
+      - name: Build CLI and bundled Action
+        run: pnpm build
+      - name: Verify generated Action is committed
+        run: git diff --exit-code -- action/dist/index.js
+      - name: Run tests
+        run: pnpm test
+      - name: Run synthetic corpus benchmark
+        run: pnpm benchmark
+      - name: Smoke-test CLI
+        run: pnpm smoke:cli
+      - name: Smoke-test bundled Action
+        run: pnpm test:action
+      - name: Audit production dependencies
+        run: pnpm audit --prod
+      - name: Dry-run npm package
+        run: npm pack --dry-run --ignore-scripts
