@@ -51,7 +51,23 @@ jobs:
         run: pnpm pack --pack-destination release
       - name: Dry-run npm publication
         run: npm publish "release/attesthook-${GITHUB_REF_NAME#v}.tgz" --dry-run --ignore-scripts
+      - name: Check for a bootstrap publication
+        id: registry
+        shell: bash
+        run: |
+          package_name="$(node -p "require('./package.json').name")"
+          package_version="${GITHUB_REF_NAME#v}"
+          package_file="release/${package_name}-${package_version}.tgz"
+          local_shasum="$(sha1sum "$package_file" | cut -d' ' -f1)"
+          if remote_shasum="$(npm view "$package_name@$package_version" dist.shasum --json 2>/dev/null | tr -d '"')"; then
+            test -n "$remote_shasum"
+            test "$local_shasum" = "$remote_shasum"
+            echo "already-published=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "already-published=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Publish to npm with provenance
+        if: steps.registry.outputs.already-published != 'true'
         run: npm publish "release/attesthook-${GITHUB_REF_NAME#v}.tgz" --access public --provenance --ignore-scripts
       - name: Create immutable-version GitHub release
         env:
