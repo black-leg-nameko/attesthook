@@ -8,7 +8,7 @@
     "verdicts": [
       {
         "claimType": "tests",
-        "receiptId": "01KZPZ7KR8D7RBXS624GXPEEGC",
+        "receiptId": "<generated>",
         "verdict": "VERIFIED",
         "reasonCode": "EVIDENCE_STABLE",
         "exitCode": 0,
@@ -17,7 +17,7 @@
       },
       {
         "claimType": "build",
-        "receiptId": "01KZPZ7KVSWM8WJPNDCE5X14Q2",
+        "receiptId": "<generated>",
         "verdict": "VERIFIED",
         "reasonCode": "EVIDENCE_STABLE",
         "exitCode": 0,

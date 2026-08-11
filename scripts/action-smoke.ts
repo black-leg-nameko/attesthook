@@ -130,12 +130,16 @@ try {
     pullRequestTargetRefused:
       forbidden.code !== 0 && forbidden.stderr.includes("refuses"),
   });
+  const evidenceReport = structuredClone(report);
+  for (const verdict of evidenceReport.cliJson.verdicts) {
+    verdict.receiptId = "<generated>";
+  }
   await mkdir(join(projectRoot, "artifacts", "validation"), {
     recursive: true,
   });
   await writeFile(
     join(projectRoot, "artifacts", "validation", "action-smoke.json"),
-    `${JSON.stringify(report, null, 2)}\n`,
+    `${JSON.stringify(evidenceReport, null, 2)}\n`,
   );
   process.stdout.write(`${JSON.stringify(report)}\n`);
   if (

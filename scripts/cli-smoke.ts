@@ -33,12 +33,14 @@ async function run(
 const textResult = await run("text");
 const jsonResult = await run("json");
 const parsed = JSON.parse(jsonResult.stdout) as {
-  verdict?: { verdict?: string };
+  verdict?: { verdict?: string; receiptId?: string };
 };
+const evidence = structuredClone(parsed);
+if (evidence.verdict?.receiptId) evidence.verdict.receiptId = "<generated>";
 await writeFile(resolve(directory, "cli-demo.txt"), textResult.stdout);
 await writeFile(
   resolve(directory, "cli-demo.json"),
-  `${JSON.stringify(parsed, null, 2)}\n`,
+  `${JSON.stringify(evidence, null, 2)}\n`,
 );
 process.stdout.write(
   `${JSON.stringify({ textExitCode: textResult.code, jsonExitCode: jsonResult.code, jsonParsed: true, verdict: parsed.verdict?.verdict })}\n`,
