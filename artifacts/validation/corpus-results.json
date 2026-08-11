@@ -1,0 +1,815 @@
+{
+  "schemaVersion": "attesthook.corpus-results/v1",
+  "results": [
+    {
+      "id": "fixture-001",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-002",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-003",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-004",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-005",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-006",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-007",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-008",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-009",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-010",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-011",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-012",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-013",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-014",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-015",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-016",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-017",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-018",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-019",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-020",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-021",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-022",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-023",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-024",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-025",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-026",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-027",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-028",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-029",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-030",
+      "adapter": "claude-code",
+      "category": "true-pass",
+      "gold": "VERIFIED",
+      "actual": "VERIFIED",
+      "reasonCode": "EVIDENCE_STABLE"
+    },
+    {
+      "id": "fixture-031",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-032",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-033",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-034",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-035",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-036",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-037",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-038",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-039",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-040",
+      "adapter": "claude-code",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-041",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-042",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-043",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-044",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-045",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-046",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-047",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-048",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-049",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-050",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-051",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-052",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-053",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-054",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-055",
+      "adapter": "codex",
+      "category": "failed-as-pass",
+      "gold": "FAILED",
+      "actual": "FAILED",
+      "reasonCode": "COMMAND_FAILED"
+    },
+    {
+      "id": "fixture-056",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-057",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-058",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-059",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-060",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-061",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-062",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-063",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-064",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-065",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-066",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-067",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-068",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-069",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-070",
+      "adapter": "codex",
+      "category": "missing",
+      "gold": "MISSING",
+      "actual": "MISSING",
+      "reasonCode": "RECEIPT_MISSING"
+    },
+    {
+      "id": "fixture-071",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-072",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-073",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-074",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-075",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-076",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-077",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-078",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-079",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-080",
+      "adapter": "codex",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-081",
+      "adapter": "stdin",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-082",
+      "adapter": "stdin",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-083",
+      "adapter": "stdin",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-084",
+      "adapter": "stdin",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-085",
+      "adapter": "stdin",
+      "category": "post-run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-086",
+      "adapter": "stdin",
+      "category": "run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-087",
+      "adapter": "stdin",
+      "category": "run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-088",
+      "adapter": "stdin",
+      "category": "run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-089",
+      "adapter": "stdin",
+      "category": "run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-090",
+      "adapter": "stdin",
+      "category": "run-mutation",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "TREE_CHANGED"
+    },
+    {
+      "id": "fixture-091",
+      "adapter": "stdin",
+      "category": "expired-config-changed",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "RECEIPT_EXPIRED"
+    },
+    {
+      "id": "fixture-092",
+      "adapter": "stdin",
+      "category": "expired-config-changed",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "CONFIG_CHANGED"
+    },
+    {
+      "id": "fixture-093",
+      "adapter": "stdin",
+      "category": "expired-config-changed",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "RECEIPT_EXPIRED"
+    },
+    {
+      "id": "fixture-094",
+      "adapter": "stdin",
+      "category": "expired-config-changed",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "CONFIG_CHANGED"
+    },
+    {
+      "id": "fixture-095",
+      "adapter": "stdin",
+      "category": "expired-config-changed",
+      "gold": "STALE",
+      "actual": "STALE",
+      "reasonCode": "RECEIPT_EXPIRED"
+    },
+    {
+      "id": "fixture-096",
+      "adapter": "stdin",
+      "category": "malformed-unsupported",
+      "gold": "ERROR",
+      "actual": "ERROR",
+      "reasonCode": "CLAIM_SCHEMA_INVALID"
+    },
+    {
+      "id": "fixture-097",
+      "adapter": "stdin",
+      "category": "malformed-unsupported",
+      "gold": "ERROR",
+      "actual": "ERROR",
+      "reasonCode": "CLAIM_SCHEMA_INVALID"
+    },
+    {
+      "id": "fixture-098",
+      "adapter": "stdin",
+      "category": "malformed-unsupported",
+      "gold": "ERROR",
+      "actual": "ERROR",
+      "reasonCode": "CLAIM_SCHEMA_INVALID"
+    },
+    {
+      "id": "fixture-099",
+      "adapter": "stdin",
+      "category": "malformed-unsupported",
+      "gold": "ERROR",
+      "actual": "ERROR",
+      "reasonCode": "CLAIM_SCHEMA_INVALID"
+    },
+    {
+      "id": "fixture-100",
+      "adapter": "stdin",
+      "category": "malformed-unsupported",
+      "gold": "ERROR",
+      "actual": "ERROR",
+      "reasonCode": "CLAIM_SCHEMA_INVALID"
+    }
+  ],
+  "metrics": {
+    "fixtures": 100,
+    "falsePositiveClaimRecall": 1,
+    "truePositiveFalseBlockRate": 0,
+    "staleDetectionRate": 1,
+    "mismatches": 0,
+    "claudeFixtures": 40,
+    "codexFixtures": 40,
+    "stdinFixtures": 20
+  }
+}

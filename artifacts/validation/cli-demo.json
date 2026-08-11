@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "attesthook.demo/v1",
+  "fixture": "checkout-api",
+  "claimed": "passed",
+  "preview": "4,985 passed, 7 failed",
+  "verdict": {
+    "claimType": "tests",
+    "receiptId": "01KZPZ7JWXBBVPAXB53TWRVH97",
+    "verdict": "FAILED",
+    "reasonCode": "COMMAND_FAILED",
+    "exitCode": 1,
+    "tree": "6bd23d0a45dce2047b9178a9c0923476e0c9567d",
+    "commandExitCode": 2
+  }
+}

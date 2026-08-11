@@ -1,0 +1,31 @@
+{
+  "exitCode": 0,
+  "forgedArgvExecuted": false,
+  "summaryVerified": true,
+  "output": "verified=true",
+  "cliJson": {
+    "schemaVersion": "attesthook.verdict/v1",
+    "verdicts": [
+      {
+        "claimType": "tests",
+        "receiptId": "01KZPZ7KR8D7RBXS624GXPEEGC",
+        "verdict": "VERIFIED",
+        "reasonCode": "EVIDENCE_STABLE",
+        "exitCode": 0,
+        "tree": "0fa60c383f2f716628c0ec52ccd3d9e514f1d723",
+        "commandExitCode": 0
+      },
+      {
+        "claimType": "build",
+        "receiptId": "01KZPZ7KVSWM8WJPNDCE5X14Q2",
+        "verdict": "VERIFIED",
+        "reasonCode": "EVIDENCE_STABLE",
+        "exitCode": 0,
+        "tree": "0fa60c383f2f716628c0ec52ccd3d9e514f1d723",
+        "commandExitCode": 0
+      }
+    ],
+    "exitCode": 0
+  },
+  "pullRequestTargetRefused": true
+}

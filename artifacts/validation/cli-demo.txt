@@ -1,0 +1,9 @@
+checkout-api: 4,985 passed, 7 failed
+
+ATTESTHOOK BLOCKED
+claim    verdict    evidence
+tests    FAILED     COMMAND_FAILED · tree 6bd23d0 · exit 2
+next     attesthook run <claim>
+receipt  EXIT 2 · 4,985/4,992 · tree 6bd23d0
+reason   no passing receipt exists for the current tree
+next     attesthook run tests
